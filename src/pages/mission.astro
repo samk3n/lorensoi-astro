@@ -1,0 +1,72 @@
+---
+import { Image } from "astro:assets";
+import Layout from "../layouts/Layout.astro";
+import bg1 from "../assets/bg1.png";
+import bg1vertical from "../assets/bg1-vertical.png";
+
+const items = [
+    "Un accompagnement",
+    "Un accueil",
+    "Une écoute empathique",
+    "Un respect",
+    "Un travail au niveau du coeur",
+    "Une présence",
+    "Un espace-temps",
+    "Un espace de liberté",
+    "Une douceur",
+    "Une profondeur",
+    "Mon expérience personnelle",
+    "Des outils fiables, testés, sans riques",
+    "Un enssignement et des pratiques",
+    "Mon vécu",
+];
+---
+
+<Layout
+    title="Ma mission – Écoute, respect, autonomie"
+    description="Accompagnement cœur-à-cœur, outils éprouvés et pédagogie vers l’autonomie."
+>
+    <section class="relative pt-32 pb-16">
+        <div class="absolute inset-0 overflow-hidden">
+            <Image src={bg1} alt="Hero" class="hidden md:block opacity-50" />
+            <Image src={bg1vertical} alt="Hero" class="md:hidden opacity-50" />
+        </div>
+        <div class="container mx-auto px-4 text-center reveal">
+            <h1 class="text-secondary">Ma Mission de Vie</h1>
+            <p class="max-w-3xl mx-auto mt-4">
+                Ce que mon accompagnement vous apportera:
+            </p>
+        </div>
+    </section>
+
+    <section
+        class="container mx-auto px-4 grid sm:grid-cols-2 lg:grid-cols-3 gap-8 reveal"
+    >
+        {
+            items.map((item) => {
+                return (
+                    <div class="bg-surface p-6 rounded-lg border border-tertiary/40 shadow-lg">
+                        <h3 class="text-2xl font-medium text-tertiary">
+                            {item}
+                        </h3>
+                    </div>
+                );
+            })
+        }
+    </section>
+
+    <section class="text-center">
+        <div class="container mx-auto px-4 reveal">
+            <p class="text-xl mb-8">
+                Ma plus grande joie est de vous voir repartir avec des clés pour
+                devenir l'acteur principal de votre bien-être.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="/credo" class="btn btn-secondary"
+                    >Découvrir mon crédo</a
+                >
+                <a href="/contact" class="btn btn-primary">Me contacter</a>
+            </div>
+        </div>
+    </section>
+</Layout>

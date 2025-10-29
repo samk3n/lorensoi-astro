@@ -1,0 +1,41 @@
+{
+    "siteName": "Lorensoi",
+    "url": "https://lorensoi.fr",
+    "metaDescription": "Accompagnement bien-être à Colmar : kinésiologie, thérapie crânio-sacrée, coaching de vie. Écoute, respect et outils éprouvés. Prenez rendez-vous.",
+    "website": {
+        "id": "#website",
+        "name": "Lorensoi : Éveillez l’Or qui est en vous",
+        "description": "Accompagnement bien-être à Colmar : kinésiologie, thérapie crânio-sacrée, coaching de vie. Écoute, respect et outils éprouvés. Prenez rendez-vous.",
+        "homePageName": "Accueil",
+        "lang": "fr",
+        "faviconPath": "/favicon.png",
+        "ogSiteName": "Lorensoi",
+        "defaultOgImage": "/og-default.jpg"
+    },
+    "organization": {
+        "id": "#organization",
+        "type": "LocalBusiness",
+        "name": "Lorensoi",
+        "url": "https://lorensoi.fr",
+        "logoPath": "/logo.svg",
+        "address": {
+            "street": "22 Rue du Raisin",
+            "city": "Colmar",
+            "zip": "68000",
+            "state": "Grand Est",
+            "country": "FR"
+        },
+        "contact": {
+            "phone": "+33604045892",
+            "email": "lorensoi.laurence@gmail.com",
+            "type": "Prise de rendez-vous"
+        },
+        "socialLinks": []
+    },
+    "person": {
+        "id": "#person",
+        "name": "Laurence Routier",
+        "jobTitle": "Praticienne en kinésiologie, thérapie crânio-sacrée et coaching de vie",
+        "sameAs": []
+    }
+}

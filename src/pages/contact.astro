@@ -1,0 +1,135 @@
+---
+import Layout from "../layouts/Layout.astro";
+import * as clientdata from "../data/clientdata.json";
+---
+
+<Layout
+    title="Contact – Prendre rendez-vous à Colmar"
+    description="Téléphone, email, formulaire. Séances sur rendez-vous à Colmar."
+>
+    <section class="pt-32 pb-24">
+        <div
+            class="container mx-auto px-4 grid md:grid-cols-2 gap-16 items-start"
+        >
+            <!-- Coordonnées -->
+            <div class="space-y-8 reveal">
+                <h1 class="text-secondary">Contact & Prise de Rendez-vous</h1>
+                <p>
+                    Pour toute question ou pour prendre rendez-vous, n'hésitez
+                    pas à me contacter. Les séances se déroulent sur rendez-vous
+                    à Colmar.
+                </p>
+                <div class="space-y-4">
+                    <a
+                        href={`tel:${clientdata.organization.contact.phone}`}
+                        class="flex items-center gap-4 text-xl group cursor-pointer"
+                    >
+                        <span class="p-3 rounded-md"
+                            ><svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                class="h-6 w-6 text-secondary"
+                                viewBox="0 0 20 20"
+                                fill="currentColor"
+                                ><title>Phone Icon</title><path
+                                    d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"
+                                ></path></svg
+                            ></span
+                        >
+                        <span
+                            class="group-hover:text-secondary transition-colors"
+                            >{clientdata.organization.contact.phone}</span
+                        >
+                    </a>
+                    <a
+                        href={`mailto:${clientdata.organization.contact.email}`}
+                        class="flex items-center gap-4 text-xl group cursor-pointer"
+                    >
+                        <span class="p-3 rounded-md"
+                            ><svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                class="h-6 w-6 text-secondary"
+                                viewBox="0 0 20 20"
+                                fill="currentColor"
+                                ><title>Email Icon</title><path
+                                    d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"
+                                ></path><path
+                                    d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"
+                                ></path></svg
+                            ></span
+                        >
+                        <span
+                            class="group-hover:text-secondary transition-colors"
+                            >{clientdata.organization.contact.email}</span
+                        >
+                    </a>
+                </div>
+            </div>
+            <!-- Formulaire -->
+            <div class="bg-surface p-8 rounded-lg border border-outline reveal">
+                <form action="#" method="POST" class="space-y-6">
+                    <div>
+                        <label
+                            for="name"
+                            class="block text-sm font-medium text-onSurface/80"
+                            >Nom</label
+                        >
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            required
+                            class="mt-1 block w-full bg-gray-100 border border-gray-400 rounded-md p-3"
+                        />
+                    </div>
+                    <div>
+                        <label
+                            for="email"
+                            class="block text-sm font-medium text-onSurface/80"
+                            >Email</label
+                        >
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            required
+                            class="mt-1 block w-full bg-gray-100 border border-gray-400 rounded-md p-3"
+                        />
+                    </div>
+                    <div>
+                        <label
+                            for="message"
+                            class="block text-sm font-medium text-onSurface/80"
+                            >Message</label
+                        >
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="5"
+                            required
+                            class="mt-1 block w-full bg-gray-100 border border-gray-400 rounded-md p-3"
+                        ></textarea>
+                    </div>
+                    <div class="text-xs text-onSurface/60">
+                        <input
+                            type="checkbox"
+                            id="rgpd"
+                            name="rgpd"
+                            required
+                            class="mr-2 rounded"
+                        />
+                        <label for="rgpd"
+                            >J'accepte que mes données soient utilisées pour me
+                            recontacter.</label
+                        >
+                    </div>
+                    <button type="submit" class="btn btn-primary w-full"
+                        >Envoyer le message</button
+                    >
+                    <!-- <p class="text-sm text-center text-onSurface/60">
+                        Réponse sous 24-48h ouvrées.
+                    </p> -->
+                </form>
+            </div>
+        </div>
+    </section>
+</Layout>

@@ -1,0 +1,83 @@
+---
+import Layout from "../layouts/Layout.astro";
+import pp from "../assets/laurence.jpg";
+import { Image } from "astro:assets";
+---
+
+<Layout
+    title="Qui suis-je ? – Laurence Routier, Lorensoi (Colmar)"
+    description="Praticienne depuis 2001, approche humaine et bienveillante. Découvrez mon parcours."
+>
+    <section class="pt-16 pb-16">
+        <div
+            class="container mx-auto px-4 grid md:grid-cols-5 gap-12 items-center reveal"
+        >
+            <div class="md:col-span-2">
+                <Image
+                    src={pp}
+                    alt="Portrait de Laurence Routier"
+                    class="rounded-lg shadow-2xl mx-auto"
+                />
+                <!-- <img
+                    src="https://placehold.co/600x800/0B0F19/FFFFFF?text=Laurence+Routier"
+                    alt="Portrait de Laurence Routier"
+                    class="rounded-lg shadow-2xl mx-auto"
+                /> -->
+            </div>
+            <div class="md:col-span-3 space-y-6">
+                <h1 class="text-secondary">Laurence Routier</h1>
+                <p>
+                    Je vous accompagne sur votre chemin de Vie vers la
+                    reconnexion à votre Ame, à votre réalité.
+                </p>
+                <p>
+                    J'ai suivi une formation en Kinésiologie, Thérapie
+                    Crânio-Sacrée, Coaching de Vie, TIPI, les points de KNAP et
+                    plus récemment en paroles positives et bienveillantes.
+                    J'aime le concret, les méthodes, les outils pratiques afin
+                    de m'améliorer et grandir. Dans ma pratique il y a la place
+                    aux métaphores et aux symboles. Je mets à disposition de
+                    chacun ma boîte à outils. J'utilise le test musculaire
+                    emprunt de la Kinésiologie pour le découvrir... Et comme un
+                    pas sage dans votre inconscient, l'Ame agit opère en
+                    Eveillant l'Or qui est en vous !!!
+                </p>
+                <p>
+                    Je suis passionnée depuis mon jeune âge par les solutions au Bien-Être et à l’Equilibre intérieur. Par une conférence en 2001, j’ai découvert la Kinésiologie et ai suivi les premiers cours à Colmar. J’ai tout de suite été séduite par son originalité, qui est d’utiliser le test musculaire comme moyen d’ investigation pour être à l’écoute du corps, de découvrir ses déséquilibres et de déterminer les outils les mieux adaptés permettant la restauration des potentiels et l’équilibre de la personne. Je décide d’en faire ma nouvelle profession.
+                </p>
+                <p>
+                    Quelque soit la méthode utilisée, je suis toujours ravie et heureuse d’être témoin de l’étincelle qui jaillit des yeux de la personne accompagnée. Lorsque les « pourquoi ? » se transforment en « comment ? ». Lorsque la vérité et la justesse des équilibres se font sentir en elle, lorsque les possibles deviennent accessibles, lorsque la personne s’autorise à Etre.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-primary/20">
+        <div class="container mx-auto px-4 text-center reveal">
+            <h2 class="mb-12">Mon Engagement</h2>
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <a
+                    href="/mission"
+                    class="block bg-surface p-8 rounded-lg border border-outline hover:border-secondary transition-colors cursor-pointer"
+                >
+                    <h3 class="text-3xl text-secondary mb-2">
+                        Ma Mission de Vie
+                    </h3>
+                    <p>
+                        Découvrir ce qui guide mon accompagnement au quotidien.
+                    </p>
+                </a>
+                <a
+                    href="/credo"
+                    class="block bg-surface p-8 rounded-lg border border-outline hover:border-secondary transition-colors cursor-pointer"
+                >
+                    <h3 class="text-3xl text-secondary mb-2">Mon Crédo</h3>
+                    <p>
+                        Explorer les principes fondamentaux qui animent ma
+                        pratique.
+                    </p>
+                </a>
+            </div>
+        </div>
+    </section>
+</Layout>

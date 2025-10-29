@@ -1,0 +1,140 @@
+---
+import { Image } from "astro:assets";
+import Layout from "../layouts/Layout.astro";
+import bg1 from "../assets/bg1.png";
+import bg1vertical from "../assets/bg1-vertical.png";
+---
+
+<Layout
+    title="Thérapie crânio-sacrée à Colmar – Approche douce"
+    description="Travail crâne-sacrum, fascias et LCR. Touchers légers, apaisement des tensions. Prenez rendez-vous."
+>
+    <section class="relative pt-32 pb-16">
+        <div class="absolute inset-0 overflow-hidden">
+            <Image src={bg1} alt="Hero" class="hidden md:block opacity-50" />
+            <Image src={bg1vertical} alt="Hero" class="md:hidden opacity-50" />
+        </div>
+        <div class="container mx-auto px-4 text-center reveal">
+            <h1 class="text-secondary">Thérapie Crânio-Sacrée à Colmar</h1>
+            <p class="max-w-3xl mx-auto mt-4 mb-8">
+                Une approche manuelle douce et profonde qui vise à libérer les
+                restrictions du système crânio-sacré. La séance se déroule
+                habillé(e), par des touchers légers sur le crâne, le sacrum et
+                les pieds, pour restaurer le mouvement respiratoire primaire et
+                l'harmonie du corps.
+            </p>
+            <a href="/contact" class="btn btn-primary">Prendre rendez-vous</a>
+        </div>
+    </section>
+
+    <section>
+        <div class="container mx-auto px-4 reveal">
+            <h2 class="text-center mb-12">Pour Quels Besoins ?</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div
+                    class="bg-surface p-6 rounded-lg border border-outline text-center"
+                >
+                    <h3 class="text-2xl text-tertiary mb-2">
+                        Libération des Tensions
+                    </h3>
+                    <p>
+                        Idéal pour les douleurs chroniques, migraines, stress,
+                        tensions de la mâchoire.
+                    </p>
+                </div>
+                <div
+                    class="bg-surface p-6 rounded-lg border border-outline text-center"
+                >
+                    <h3 class="text-2xl text-tertiary mb-2">
+                        Apaisement Profond
+                    </h3>
+                    <p>
+                        Favorise un état de relaxation profonde et améliore la
+                        qualité du sommeil.
+                    </p>
+                </div>
+                <div
+                    class="bg-surface p-6 rounded-lg border border-outline text-center"
+                >
+                    <h3 class="text-2xl text-tertiary mb-2">
+                        Meilleure Écoute Corporelle
+                    </h3>
+                    <p>
+                        Aide à se reconnecter à son corps, à ses sensations et à
+                        son énergie vitale.
+                    </p>
+                </div>
+            </div>
+            <div class="mt-10 lg:px-10 flex flex-col gap-6 text-xl">
+                <p>
+                    C'est une méthode d’évaluation et de traitement qui vise à
+                    corriger les différentes restrictions qui affectent notre
+                    système crânio-sacré, de sorte que les méninges ainsi que
+                    les os du cerveau retrouvent leur liberté de mouvement
+                    naturelle et, que le rythme soit restauré.
+                </p>
+                <p>
+                    La Thérapie Cranio-Sacrée englobe et agit sur tous les os du
+                    crâne, de la face, de la bouche et s’étend à la partie
+                    inférieure de la moelle, par un concept d’hydraulique et de
+                    membranes, jusqu’au sacrum. Elle agit sur le liquide
+                    céphalo-rachidien qui circule dans la boîte crânienne, la
+                    colonne vertébrale et le sacrum. Cette circulation génère un
+                    mouvement (mouvement respiratoire primaire) appelé aussi la
+                    respiration primaire, essentiel pour le bon fonctionnement
+                    de l'organisme. Elle agit aussi sur les fascias et les
+                    diaphragmes.
+                </p>
+                <p>
+                    Les traumatismes physiques et émotionnels, le stress, les
+                    difficultés de la vie, créent des malaises qui affectent le
+                    corps quelque soit la porte d'entrée : le physique, le
+                    mental ou l'émotionnel. Lorsque les déséquilibres affectent
+                    le corps, le Mouvement de Respiration Primaire dans la
+                    qualité de son rythme et de son amplitude est affecté et
+                    crée un mal-être. Pour le travail, le client est allongé sur
+                    une table de massage, il reste habillé et reçoit le toucher
+                    léger, doux et subtil du thérapeute à différents points
+                    d’écoute: le crâne, le sacrum, les pieds ou tout autre
+                    partie du corps et cela sans aucune contre indication.
+                </p>
+                <p>
+                    Cette pratique me permet aussi d’utiliser l’Energie
+                    Universelle, de la concentrer dans les mains pour la
+                    redistribuer par le Crâne et le Sacrum à tout le corps de la
+                    personne : les tensions et les émotions bloquées se
+                    libèrent, la personne accède à une sécurité et une liberté
+                    intérieures.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-primary/20">
+        <div class="container mx-auto px-4 reveal text-center">
+            <h2 class="mb-8">Déroulé & Ressentis</h2>
+            <div
+                class="max-w-2xl mx-auto space-y-4 text-left p-8 bg-surface rounded-lg border border-outline"
+            >
+                <p>
+                    Vous êtes allongé(e) confortablement sur une table de
+                    massage, tout en restant habillé(e). Par des contacts très
+                    légers, j'écoute les rythmes subtils de votre corps pour
+                    l'aider à se libérer de ses tensions.
+                </p>
+                <p>
+                    Les sensations peuvent varier : chaleur, picotements,
+                    relâchement profond, ou simplement un grand calme intérieur.
+                    Chaque séance est unique.
+                </p>
+                <p>
+                    <strong>Durée :</strong> Environ 1 heure. <a
+                        href="/tarifs"
+                        class="text-secondary hover:underline"
+                        >Voir les tarifs.</a
+                    >
+                </p>
+            </div>
+        </div>
+    </section>
+</Layout>

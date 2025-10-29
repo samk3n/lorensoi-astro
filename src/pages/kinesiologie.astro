@@ -1,0 +1,165 @@
+---
+import { Image } from "astro:assets";
+import Layout from "../layouts/Layout.astro";
+import bg1 from "../assets/bg1.png";
+import bg1vertical from "../assets/bg1-vertical.png";
+---
+
+<Layout
+    title="Kinésiologie à Colmar – Reconnexion & équilibre"
+    description="Test musculaire, auto-corrections, libération du stress. Retrouvez clarté et équilibre à Colmar."
+>
+    <section class="relative pt-32 pb-16">
+        <div class="absolute inset-0 overflow-hidden">
+            <Image src={bg1} alt="Hero" class="hidden md:block opacity-50" />
+            <Image src={bg1vertical} alt="Hero" class="md:hidden opacity-50" />
+        </div>
+        <div class="container mx-auto px-4 text-center reveal">
+            <h1 class="text-secondary">La Kinésiologie à Colmar</h1>
+            <p class="max-w-3xl mx-auto mt-4 mb-8">
+                Une thérapie de bien-être pour équilibrer vos états physique,
+                mental et émotionnel. J'utilise le test musculaire pour
+                dialoguer avec votre corps, identifier le stress et vous
+                proposer des outils pratiques (auto-corrections) pour le
+                libérer.
+            </p>
+            <a href="/contact" class="btn btn-primary">Prendre rendez-vous</a>
+        </div>
+    </section>
+
+    <section>
+        <div class="container mx-auto px-4 reveal">
+            <h2 class="text-center mb-12">Bénéfices & Cas d'Usage</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div
+                    class="bg-surface p-6 rounded-lg border border-tertiary/40 space-y-2"
+                >
+                    <h3 class="text-2xl text-tertiary">
+                        Reconnexion à son âme
+                    </h3>
+                    <p>
+                        Renforcez le dialogue avec votre corps et comprenez ses
+                        messages.
+                    </p>
+                </div>
+                <div
+                    class="bg-surface p-6 rounded-lg border border-tertiary/40 space-y-2"
+                >
+                    <h3 class="text-2xl text-tertiary">
+                        Libération de potentiels
+                    </h3>
+                    <p>
+                        Dépassez vos blocages et accédez à vos pleines
+                        capacités.
+                    </p>
+                </div>
+                <div
+                    class="bg-surface p-6 rounded-lg border border-tertiary/40 space-y-2"
+                >
+                    <h3 class="text-2xl text-tertiary">
+                        Facilitation des apprentissages
+                    </h3>
+                    <p>
+                        Améliorez votre concentration, votre mémorisation et
+                        votre créativité.
+                    </p>
+                </div>
+                <div
+                    class="bg-surface p-6 rounded-lg border border-tertiary/40 space-y-2"
+                >
+                    <h3 class="text-2xl text-tertiary">Passage à l'action</h3>
+                    <p>
+                        Gagnez en clarté et en confiance pour avancer dans vos
+                        projets.
+                    </p>
+                </div>
+            </div>
+            <div class="mt-10 lg:px-10 flex flex-col gap-6">
+                <p class="text-xl">
+                    L’originalité de la kinésiologie est d’utiliser le test
+                    musculaire c'est-à-dire la réactivité des muscles en
+                    présence de stress. Ce moyen permet de découvrir les
+                    déséquilibres afin de les corriger, les transformer, les
+                    nettoyer. Cette écoute du corps permet de déterminer les
+                    outils, les corrections les mieux adaptés à la personne.
+                </p>
+                <p class="text-xl">
+                    Parce que le corps, connecté à votre âme, sait ce qui est
+                    bon et nécessaire pour parvenir à l’équilibre et au mieux
+                    être, écoutons le et faisons lui confiance !
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-primary/20">
+        <div class="container mx-auto px-4 reveal">
+            <h2 class="text-center mb-12">Déroulé d'une séance</h2>
+            <div
+                class="max-w-4xl mx-auto grid md:grid-cols-2 gap-8 items-start"
+            >
+                <ul class="space-y-6">
+                    <li class="flex items-start gap-4">
+                        <strong class="text-secondary text-3xl font-display"
+                            >1.</strong
+                        ><span
+                            ><strong>Accueil & Écoute :</strong> Un temps d'échange
+                            pour définir votre objectif de séance.</span
+                        >
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <strong class="text-secondary text-3xl font-display"
+                            >2.</strong
+                        ><span
+                            ><strong>Test Musculaire :</strong> J'établis un dialogue
+                            avec votre corps pour identifier les blocages.</span
+                        >
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <strong class="text-secondary text-3xl font-display"
+                            >3.</strong
+                        ><span
+                            ><strong>Corrections :</strong> Utilisation de diverses
+                            techniques (points d'acupressure, mouvements...) pour
+                            libérer le stress.</span
+                        >
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <strong class="text-secondary text-3xl font-display"
+                            >4.</strong
+                        ><span
+                            ><strong>Intégration :</strong> Un temps pour ancrer
+                            les changements et vous sentir apaisé(e).</span
+                        >
+                    </li>
+                </ul>
+                <div
+                    class="bg-surface p-6 rounded-lg border border-outline space-y-4"
+                >
+                    <h3 class="text-xl font-bold">Informations pratiques</h3>
+                    <p>
+                        <strong>Tenue :</strong> Vêtements confortables recommandés.
+                    </p>
+                    <p><strong>Durée :</strong> Environ 1h-1h15.</p>
+                    <p>
+                        <strong>Tarif :</strong>
+                        <a href="/tarifs" class="text-secondary hover:underline"
+                            >Voir la grille tarifaire.</a
+                        >
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container mx-auto px-4 text-center reveal">
+            <h2 class="mb-4">Prêt(e) à retrouver l'équilibre ?</h2>
+            <p class="max-w-2xl mx-auto mb-8">
+                Contactez-moi pour discuter de vos besoins et voir comment la
+                kinésiologie peut vous aider.
+            </p>
+            <a href="/contact" class="btn btn-secondary">Contacter Laurence</a>
+        </div>
+    </section>
+</Layout>

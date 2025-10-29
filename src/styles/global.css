@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@theme {
+  /* --color-primary: #1C1F2A;
+  --color-onPrimary: #FFFFFF;
+  --color-secondary: #D4AF37;
+  --color-onSecondary: #0B0F19;
+  --color-tertiary: #6CC3B2;
+  --color-onTertiary: #0B0F19;
+  --color-error: #B00020;
+  --color-onError: #FFFFFF;
+  --color-surface: #0B0F19;
+  --color-onSurface: #E6EAF2;
+  --color-outline: #2B3040;
+  --color-outlineVariant: #3A4156; */
+
+  --color-primary: #0b237a;
+  /* Deep Indigo (for primary buttons) */
+  --color-onPrimary: #FFFFFF;
+  /* White (text on primary buttons) */
+
+  --color-secondary: #D4AF37;
+  /* Refined Gold (main accent, unchanged) */
+  --color-onSecondary: #0B0F19;
+  /* Near-Black (text on gold, unchanged) */
+
+  --color-tertiary: #4A9E8E;
+  /* Muted Teal (darker for contrast on light BG) */
+  --color-onTertiary: #FFFFFF;
+  /* White (text on teal) */
+
+  --color-error: #B00020;
+  /* Error Red (unchanged) */
+  --color-onError: #FFFFFF;
+  /* White (text on error, unchanged) */
+
+  --color-surface: #F7F8FA;
+  /* Soft Off-White (main background) */
+  --color-onSurface: #1C1F2A;
+  /* Deep Indigo (main text color) */
+
+  --color-outline: #DDE1E6;
+  /* Light Grey (for borders) */
+  --color-outlineVariant: #E8ECF0;
+  /* Lighter Grey (for subtle dividers) */
+
+  --font-display: "Cormorant Garamond", serif;
+  --font-body: "Inter", sans-serif;
+
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  --ease-soft: ease-in-out;
+  --duration-soft: 220ms;
+  --duration-quick: 160ms;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    color: var(--color-onSurface);
+    background-color: var(--color-surface);
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: 0px;
+  }
+
+  h1 {
+    @apply text-5xl md:text-6xl;
+    line-height: 1.1;
+  }
+
+  h2 {
+    @apply text-2xl sm:text-4xl md:text-5xl;
+    line-height: 1.15;
+  }
+
+  h3 {
+    @apply text-3xl md:text-4xl;
+    line-height: 1.2;
+  }
+
+  p {
+    @apply text-lg leading-relaxed;
+  }
+
+  section {
+    @apply py-16 md:py-24;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-block px-8 py-4 text-base font-semibold tracking-wide transition-transform ease-soft rounded-md cursor-pointer;
+  }
+
+  .btn-primary {
+    @apply bg-primary text-onPrimary hover:-translate-y-px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  }
+
+  .btn-secondary {
+    @apply bg-secondary text-onSecondary hover:-translate-y-px;
+  }
+}
+
+/* Scroll reveal animation */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s var(--ease-soft), transform 0.6s var(--ease-soft);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Body scroll lock when mobile menu is open */
+.overflow-hidden {
+  overflow: hidden;
+}

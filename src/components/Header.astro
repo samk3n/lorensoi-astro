@@ -1,0 +1,80 @@
+---
+import { Image } from "astro:assets";
+import logo from "../assets/logo.png"
+const navLinks = [
+    { href: "/kinesiologie", text: "Kinésiologie" },
+    { href: "/therapie-cranio-sacree", text: "Thérapie crânio-sacrée" },
+    { href: "/coaching-de-vie", text: "Coaching de vie" },
+    { href: "/qui-suis-je", text: "Qui suis-je ?" },
+    // { href: "/ateliers", text: "Ateliers" },
+    { href: "/tarifs", text: "Tarifs" },
+    // { href: "/ressources", text: "Ressources" },
+    { href: "/contact", text: "Contact" },
+];
+---
+
+<header
+    class="sticky top-0 z-50 h-20 bg-surface/80 backdrop-blur-md border-b border-outline shadow-md"
+>
+    <nav class="container mx-auto px-4 py-3 flex justify-between items-center">
+        <a href="/" class="text-3xl font-display text-secondary cursor-pointer">
+            <Image src={logo} alt="Logo de Lorensoi" class="w-20" />
+        </a>
+        <div class="hidden lg:flex items-center space-x-6">
+            {
+                navLinks.map((link) => (
+                    <a
+                        href={link.href}
+                        class="text-base text-onSurface hover:text-secondary transition-colors duration-quick group"
+                    >
+                        {link.text}
+                        <span class="block max-w-0 group-hover:max-w-full transition-all duration-soft h-0.5 bg-secondary" />
+                    </a>
+                ))
+            }
+        </div>
+        <div class="hidden lg:block">
+            <a href="/contact" class="btn btn-primary">Prendre rendez-vous</a>
+        </div>
+        <div class="lg:hidden">
+            <button
+                id="menu-button"
+                class="text-onSurface cursor-pointer"
+                aria-label="Ouvrir le menu"
+            >
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="h-8 w-8"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    ><title>Menu Icon</title><path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M4 6h16M4 12h16m-7 6h7"></path></svg
+                >
+            </button>
+        </div>
+    </nav>
+</header>
+
+<!-- Mobile Menu -->
+<div
+    id="mobile-menu"
+    class="fixed inset-0 bg-surface z-40 transform translate-x-full transition-transform duration-soft ease-soft lg:hidden"
+>
+    <div class="h-full flex flex-col items-center space-y-6 overflow-y-scroll mt-20 pt-5">
+        {
+            navLinks.map((link) => (
+                <a
+                    href={link.href}
+                    class="text-2xl font-body text-onSurface hover:text-secondary transition-colors duration-quick"
+                >
+                    {link.text}
+                </a>
+            ))
+        }
+        <a href="/contact" class="btn btn-primary mt-8">Prendre rendez-vous</a>
+    </div>
+</div>

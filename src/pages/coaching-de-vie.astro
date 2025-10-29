@@ -1,0 +1,113 @@
+---
+import { Image } from "astro:assets";
+import Layout from "../layouts/Layout.astro";
+import bg1 from "../assets/bg1.png";
+import bg1vertical from "../assets/bg1-vertical.png";
+---
+
+<Layout
+    title="Coaching de vie – Révélateur de talents à Colmar"
+    description="De “Pourquoi ?” à “Comment ?”. Outils-jeux, alignement pensée-parole-action, passage à l’action."
+>
+    <section class="relative pt-32 pb-16">
+        <div class="absolute inset-0 overflow-hidden">
+            <Image src={bg1} alt="Hero" class="hidden md:block opacity-50" />
+            <Image src={bg1vertical} alt="Hero" class="md:hidden opacity-50" />
+        </div>
+        <div class="container mx-auto px-4 text-center reveal">
+            <h1 class="text-secondary">
+                Coaching de Vie : Révélateur de Talents
+            </h1>
+            <p class="max-w-3xl mx-auto mt-4 mb-8">
+                Ensemble, nous faisons émerger vos ressources et vos talents
+                cachés. Grâce au test musculaire et à des outils-jeux, nous
+                passons du “Pourquoi ?” au “Comment ?” pour vous permettre
+                d'avancer concrètement et d'aligner votre pensée, votre parole
+                et vos actions.
+            </p>
+            <a href="/contact" class="btn btn-primary">Prendre rendez-vous</a>
+        </div>
+    </section>
+
+    <section>
+        <div class="container mx-auto px-4 reveal">
+            <h2 class="text-center mb-12">Objectifs du Coaching</h2>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div
+                    class="bg-surface p-6 rounded-lg border border-outline text-center space-y-2"
+                >
+                    <h3 class="text-2xl text-tertiary">Clarté</h3>
+                    <p>Clarifier vos objectifs personnels ou professionnels.</p>
+                </div>
+                <div
+                    class="bg-surface p-6 rounded-lg border border-outline text-center space-y-2"
+                >
+                    <h3 class="text-2xl text-tertiary">Décisions</h3>
+                    <p>
+                        Prendre des décisions importantes avec plus de sérénité.
+                    </p>
+                </div>
+                <div
+                    class="bg-surface p-6 rounded-lg border border-outline text-center space-y-2"
+                >
+                    <h3 class="text-2xl text-tertiary">Confiance</h3>
+                    <p>
+                        Renforcer votre confiance en vous et votre estime
+                        personnelle.
+                    </p>
+                </div>
+                <div
+                    class="bg-surface p-6 rounded-lg border border-outline text-center space-y-2"
+                >
+                    <h3 class="text-2xl text-tertiary">Action</h3>
+                    <p>
+                        Élaborer un plan d'action concret pour atteindre vos
+                        buts.
+                    </p>
+                </div>
+            </div>
+            <div class="mt-10 lg:px-10 flex flex-col gap-6 text-xl">
+                <p>
+                    J'accompagne la personne à découvrir son potentiel, ses
+                    aptitudes à surmonter les problèmes et diriger sa vie. Par
+                    mon attitude et l'utilisation appropriée, révélée par le
+                    test musculaire, de mes outils-jeux, l’actif de la personne
+                    se met en lumière; émerge ce qui se cache à l’intérieur
+                    d’elle, afin que les possibles s’ouvrent.
+                </p>
+                <p>
+                    Le coaching de Vie c’est tendre au plus près à l’alignement
+                    « Pensée, parole action », c’est ouvrir à la place des «
+                    pourquoi ? » le champ des « comment ? ».
+                </p>
+                <p>
+                    Associé au test musculaire c'est un concept révolutionnaire
+                    pour vous accompagner à sortir des schémas qui rétrécissent
+                    votre vie afin d’en être responsable et acteur.
+                </p>
+                <p>
+                    En séance, j'actionne le levier du coaching de vie, avec ses
+                    jeux et prises de conscience, pour vous propulser vers vos
+                    choix.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-primary/20">
+        <div class="container mx-auto px-4 text-center reveal">
+            <h2 class="mb-8">Ma Méthode & le Cadre</h2>
+            <div
+                class="max-w-2xl mx-auto text-left p-8 bg-surface rounded-lg border border-outline"
+            >
+                <p>
+                    Mon approche est toujours bienveillante et centrée sur vous.
+                    Nous travaillons ensemble dans un espace de confiance pour
+                    identifier vos forces et les leviers de changement.
+                    J'intègre des rituels simples pour vous aider à ancrer les
+                    nouvelles habitudes et perspectives dans votre quotidien.
+                </p>
+            </div>
+        </div>
+    </section>
+</Layout>

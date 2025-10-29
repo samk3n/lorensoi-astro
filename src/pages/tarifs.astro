@@ -1,0 +1,56 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout
+    title="Tarifs des séances – 65 €/h – Bons cadeaux"
+    description="Séance 65 €/h, kinésiologie adaptée 90 €. Offrez une séance à vos proches."
+>
+    <section class="pt-32 pb-24">
+        <div class="container mx-auto px-4 text-center reveal">
+            <h1 class="text-secondary mb-12">Tarifs</h1>
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <!-- Grille Simple -->
+                <div
+                    class="bg-surface p-8 rounded-lg border border-outline text-left space-y-6"
+                >
+                    <div class="pb-4 border-b border-outlineVariant">
+                        <p class="text-lg">Séance individuelle</p>
+                        <p class="text-4xl font-display text-secondary">
+                            65 € <span class="text-lg text-onSurface/80"
+                                >/ heure</span>
+                        </p>
+                        <p class="text-sm text-onSurface/60">
+                            (Kinésiologie, Thérapie Crânio-Sacrée, Coaching)
+                        </p>
+                    </div>
+                    <div class="">
+                        <p class="text-lg">Séance kinésiologie adaptée</p>
+                        <p class="text-4xl font-display text-secondary">90 €</p>
+                        <p class="text-sm text-onSurface/60">
+                            (Sur contact préalable, pour des besoins
+                            spécifiques)
+                        </p>
+                    </div>
+                </div>
+                <!-- Bons Cadeaux -->
+                <div
+                    class="bg-primary/20 p-8 rounded-lg flex flex-col justify-center items-center text-center"
+                >
+                    <h2 class="text-3xl text-secondary mb-4">Bons Cadeaux</h2>
+                    <p class="mb-6">
+                        Offrez un moment de bien-être et de reconnexion à vos
+                        proches. Une idée cadeau originale et pleine de sens.
+                    </p>
+                    <a
+                        href="/contact?subject=Bon+Cadeau"
+                        class="btn btn-secondary">Offrir une séance</a
+                    >
+                </div>
+            </div>
+            <p class="mt-12 text-onSurface/80">
+                Paiement par chèque ou espèces.
+            </p>
+        </div>
+    </section>
+</Layout>
